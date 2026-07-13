@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Portfolio | Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar navbar-expand-md container py-3">
+    <a class="navbar-brand logo" href="index.html">PORTFOLIO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-md-4 text-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Tech Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="films.html">Creative Work</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<section class="contact-section">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-lg-5 reveal">
+        <h2 class="contact-title">GET IN<br><span class="highlight">TOUCH</span></h2>
+        <p class="text-muted mt-3">
+          I'm looking for a job or OJT opportunity where I can gain more experience and grow
+          professionally. I'm willing to learn new skills, adapt to different tasks, work under
+          pressure, and follow instructions well. If given the opportunity, I'm ready to join
+          your team and contribute my best.
+        </p>
+
+        <div class="contact-info-item">
+          <i class="fas fa-envelope"></i>
+          <span>dolormenterodenmaemanlulu@gmail.com</span>
+        </div>
+        <div class="contact-info-item">
+          <i class="fas fa-phone"></i>
+          <span>0955 448 9851</span>
+        </div>
+        <div class="contact-info-item">
+          <i class="fas fa-location-dot"></i>
+          <span>Mangandingay, Science City of Muñoz,<br>Nueva Ecija</span>
+        </div>
+
+        <div class="social-icons-inline mt-4">
+          <a href="https://www.facebook.com/rodenmae.dolormente.1" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/resplenden___/?hl=en" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/roden-dolormente-4b66b7421/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        <form id="contactForm" action="https://formsubmit.co/dolormenterodenmaemanlulu@gmail.com" method="POST">
+          <!-- FormSubmit settings: no captcha page, plain subject line -->
+          <input type="hidden" name="_subject" value="New message from portfolio site">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="col-12">
+              <input type="text" class="form-control" name="subject" placeholder="Subject" required>
+            </div>
+            <div class="col-12">
+              <textarea class="form-control" name="message" rows="6" placeholder="Your Message" required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn-yellow-solid">SEND MESSAGE</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="mb-2 copyright">&copy; <span id="year"></span> Portfolio. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/rodenmae.dolormente.1" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/resplenden___/?hl=en" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/roden-dolormente-4b66b7421/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
